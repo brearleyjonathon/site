@@ -1,0 +1,16 @@
+{
+ "axis": "Energy a year, kWh per m² of floor, one house in Phoenix",
+ "legend": [["hollow", "Default ground temperature"], ["solid", "Ground temperature from Jerboa"]],
+ "sets": {
+  "": {
+   "unit": "kWh/m²",
+   "max": 40,
+   "note": "Cooling rises by 12 kWh/m², and heating falls by 4.",
+   "compare": {"to": "series", "name": "the default"},
+   "rows": [
+    {"label": "Heating", "values": [36, 32]},
+    {"label": "Cooling", "values": [22, 34]}
+   ]
+  }
+ }
+}

@@ -15,9 +15,10 @@
 
 ## Tool Development
 
-- [**W/m²-K**](https://w-per-m2k.com/), browser calculators for the U-value of building assemblies, from layered walls and two-dimensional details to glazing and whole envelopes :: 2026
-- [**Land Surface Temperature**](https://landsurfacetemperature.com/), a web interface to Google Earth Engine for downloading land surface temperature and NDVI maps :: 2026
-- [**Jerboa**](https://www.food4rhino.com/en/app/jerboa), a Grasshopper toolset for modelling the ground under a building in EnergyPlus, released with the thesis :: 2022
+- [**setpoint**](setpoint/), a heat pump simulator that finds a lower-cost thermostat schedule for a home :: 2026
+- [**W/m²-K**](w-per-m2k/), browser calculators for the U-value of building assemblies, from layered walls and two-dimensional details to glazing and whole envelopes :: 2026
+- [**Land Surface Temperature**](land-surface-temperature/), a web interface to Google Earth Engine for downloading land surface temperature and NDVI maps :: 2026
+- [**Jerboa**](jerboa/), a Grasshopper toolset for modelling the ground under a building in EnergyPlus, released with the thesis :: 2022
 
 ## Studio
 
