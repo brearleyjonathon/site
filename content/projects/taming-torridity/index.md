@@ -51,6 +51,26 @@ It is easy to miss. Every method runs without complaint, and in a large building
 
 The thesis compares the several available methods for modeling ground-coupled slabs and basements, and proposes a simplified analytical approach based on results from detailed Kiva and Ground Domain models. These methods, and the analytical one, are released in a Grasshopper plugin called [Jerboa](https://www.food4rhino.com/en/app/jerboa). Design work that follows uses Ground Domain.
 
+### The comparison, run again
+
+In January 2027 the comparison was run again with Jerboa 2.0.1 and EnergyPlus 25.2. It adds Run FV, the ground solver that is new in version 2.0. The slab preprocessor has no component in this version, so its bars use the ground temperatures from the thesis.
+
+![Seven ways to model the same ground, run again](ground-rerun.json)
+
+Cooling is higher than in the thesis with every method. Jerboa 1.1 underestimated the FC factor's slab edge loss, and EnergyPlus 9.6 did not balance the heat between a Kiva floor and the room. The house was also rebuilt, which accounts for part of the increase.
+
+Read Kiva as an upper estimate. It calculates warmer ground than Run FV, and EnergyPlus gives its house a smaller, less efficient air conditioner.
+
+The power outage was run again too. Heating, cooling, mechanical ventilation, lights, and plugs are off. One case has no ventilation. In the other, every window opens halfway when outdoor air is less than 1 °C warmer than the room.
+
+![The power outage, run again](outage-rerun.json)
+
+This chart shows air temperature. Without ventilation the indoor humidity nears 100%, where the heat index formula is not valid. The FC factor is left out because it follows Run FV, up to about 2 °C warmer.
+
+The FC factor and Run FV use one ground temperature per month, so their soil does not respond as the house warms up. Ground Domain and Kiva calculate the soil hour by hour, which suits an outage better.
+
+These runs do not reproduce the outage results in the thesis, and the cause is unknown. With insulation under the slab, the default ground, and natural ventilation, the house in Phoenix passes a heat index of 32 °C for 107 hours, where the thesis has 92. In Austin it is 39 hours, where the thesis has 51.
+
 ## Three moves
 
 The design work is set in Phoenix, in 2050 weather, and keeps code-minimum walls and windows throughout, to see how close building form alone can come to Passive House performance. Each strategy is tested on its own and then combined in a development on a 65 by 100 foot lot, intended to represent a typical lot for a single family home.

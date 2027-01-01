@@ -1,0 +1,275 @@
+{
+ "axis": "Cooling a year, kWh per m² of floor, one single-storey house",
+ "switches": [
+  {
+   "label": "City",
+   "options": [
+    "Phoenix",
+    "Austin"
+   ]
+  },
+  {
+   "label": "Slab",
+   "options": [
+    "No insulation",
+    "R10 under the slab"
+   ]
+  }
+ ],
+ "legend": [
+  [
+   "hollow",
+   "A fixed ground temperature each month"
+  ],
+  [
+   "solid",
+   "The soil worked out hour by hour"
+  ]
+ ],
+ "sets": {
+  "Phoenix / No insulation": {
+   "unit": "kWh/m²",
+   "max": 45,
+   "note": "On a bare slab, Kiva gives 5.5 times as much cooling as the EnergyPlus default. Run FV, the FC factor, and Ground Domain are within 3 kWh/m² of each other.",
+   "compare": {
+    "to": "row",
+    "row": 4,
+    "name": "Run FV"
+   },
+   "rows": [
+    {
+     "label": "EnergyPlus default, 18 °C",
+     "values": [
+      8.0
+     ],
+     "style": "hollow"
+    },
+    {
+     "label": "Rule of thumb, 2 °C under the thermostat",
+     "values": [
+      16.9
+     ],
+     "style": "hollow"
+    },
+    {
+     "label": "Slab preprocessor, with the thesis temperatures",
+     "values": [
+      23.4
+     ],
+     "style": "hollow"
+    },
+    {
+     "label": "FC factor",
+     "values": [
+      35.1
+     ],
+     "style": "hollow"
+    },
+    {
+     "label": "Run FV",
+     "values": [
+      36.3
+     ],
+     "style": "hollow"
+    },
+    {
+     "label": "Ground Domain",
+     "values": [
+      33.8
+     ],
+     "style": "solid"
+    },
+    {
+     "label": "Kiva",
+     "values": [
+      44.3
+     ],
+     "style": "solid"
+    }
+   ]
+  },
+  "Phoenix / R10 under the slab": {
+   "unit": "kWh/m²",
+   "max": 45,
+   "note": "With insulation under the slab, the methods range from 25.8 to 40.5 kWh/m². Without Kiva, the highest is 34.3.",
+   "compare": {
+    "to": "row",
+    "row": 4,
+    "name": "Run FV"
+   },
+   "rows": [
+    {
+     "label": "EnergyPlus default, 18 °C",
+     "values": [
+      25.8
+     ],
+     "style": "hollow"
+    },
+    {
+     "label": "Rule of thumb, 2 °C under the thermostat",
+     "values": [
+      27.8
+     ],
+     "style": "hollow"
+    },
+    {
+     "label": "Slab preprocessor, with the thesis temperatures",
+     "values": [
+      29.0
+     ],
+     "style": "hollow"
+    },
+    {
+     "label": "FC factor",
+     "values": [
+      32.5
+     ],
+     "style": "hollow"
+    },
+    {
+     "label": "Run FV",
+     "values": [
+      34.3
+     ],
+     "style": "hollow"
+    },
+    {
+     "label": "Ground Domain",
+     "values": [
+      31.2
+     ],
+     "style": "solid"
+    },
+    {
+     "label": "Kiva",
+     "values": [
+      40.5
+     ],
+     "style": "solid"
+    }
+   ]
+  },
+  "Austin / No insulation": {
+   "unit": "kWh/m²",
+   "max": 45,
+   "note": "Austin has the same 5.5 times between the default and Kiva. Run FV, the FC factor, and Ground Domain nearly agree.",
+   "compare": {
+    "to": "row",
+    "row": 4,
+    "name": "Run FV"
+   },
+   "rows": [
+    {
+     "label": "EnergyPlus default, 18 °C",
+     "values": [
+      6.9
+     ],
+     "style": "hollow"
+    },
+    {
+     "label": "Rule of thumb, 2 °C under the thermostat",
+     "values": [
+      15.6
+     ],
+     "style": "hollow"
+    },
+    {
+     "label": "Slab preprocessor, with the thesis temperatures",
+     "values": [
+      17.0
+     ],
+     "style": "hollow"
+    },
+    {
+     "label": "FC factor",
+     "values": [
+      27.7
+     ],
+     "style": "hollow"
+    },
+    {
+     "label": "Run FV",
+     "values": [
+      27.5
+     ],
+     "style": "hollow"
+    },
+    {
+     "label": "Ground Domain",
+     "values": [
+      27.6
+     ],
+     "style": "solid"
+    },
+    {
+     "label": "Kiva",
+     "values": [
+      37.8
+     ],
+     "style": "solid"
+    }
+   ]
+  },
+  "Austin / R10 under the slab": {
+   "unit": "kWh/m²",
+   "max": 45,
+   "note": "With insulation under the slab, the methods range from 23.3 to 34.8 kWh/m². Without Kiva, the highest is 27.7.",
+   "compare": {
+    "to": "row",
+    "row": 4,
+    "name": "Run FV"
+   },
+   "rows": [
+    {
+     "label": "EnergyPlus default, 18 °C",
+     "values": [
+      23.3
+     ],
+     "style": "hollow"
+    },
+    {
+     "label": "Rule of thumb, 2 °C under the thermostat",
+     "values": [
+      25.5
+     ],
+     "style": "hollow"
+    },
+    {
+     "label": "Slab preprocessor, with the thesis temperatures",
+     "values": [
+      26.7
+     ],
+     "style": "hollow"
+    },
+    {
+     "label": "FC factor",
+     "values": [
+      27.7
+     ],
+     "style": "hollow"
+    },
+    {
+     "label": "Run FV",
+     "values": [
+      27.5
+     ],
+     "style": "hollow"
+    },
+    {
+     "label": "Ground Domain",
+     "values": [
+      26.8
+     ],
+     "style": "solid"
+    },
+    {
+     "label": "Kiva",
+     "values": [
+      34.8
+     ],
+     "style": "solid"
+    }
+   ]
+  }
+ }
+}
