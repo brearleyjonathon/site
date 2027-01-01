@@ -33,7 +33,7 @@
    "note": "On a bare slab the methods disagree by nearly four times. The preprocessor used in the four-city study gives a quarter less cooling than Kiva.",
    "compare": {
     "to": "row",
-    "row": 5,
+    "row": 4,
     "name": "Kiva"
    },
    "rows": [
@@ -59,13 +59,6 @@
      "style": "hollow"
     },
     {
-     "label": "FC factor",
-     "values": [
-      25.7
-     ],
-     "style": "hollow"
-    },
-    {
      "label": "Ground Domain",
      "values": [
       27.3
@@ -87,7 +80,7 @@
    "note": "With insulation under the slab the ground matters less, and every method lands within 4 kWh/m² of the others.",
    "compare": {
     "to": "row",
-    "row": 5,
+    "row": 4,
     "name": "Kiva"
    },
    "rows": [
@@ -113,13 +106,6 @@
      "style": "hollow"
     },
     {
-     "label": "FC factor",
-     "values": [
-      25.8
-     ],
-     "style": "hollow"
-    },
-    {
      "label": "Ground Domain",
      "values": [
       26.3
@@ -141,7 +127,7 @@
    "note": "Austin's bare slab spreads the methods even wider. The preprocessor gives over a third less cooling than Kiva.",
    "compare": {
     "to": "row",
-    "row": 5,
+    "row": 4,
     "name": "Kiva"
    },
    "rows": [
@@ -167,13 +153,6 @@
      "style": "hollow"
     },
     {
-     "label": "FC factor",
-     "values": [
-      23.5
-     ],
-     "style": "hollow"
-    },
-    {
      "label": "Ground Domain",
      "values": [
       24.3
@@ -195,7 +174,7 @@
    "note": "With insulation under the slab, Austin's methods land within 4 kWh/m² of each other too.",
    "compare": {
     "to": "row",
-    "row": 5,
+    "row": 4,
     "name": "Kiva"
    },
    "rows": [
@@ -217,13 +196,6 @@
      "label": "Slab preprocessor, as in the four-city study",
      "values": [
       23.5
-     ],
-     "style": "hollow"
-    },
-    {
-     "label": "FC factor",
-     "values": [
-      24.0
      ],
      "style": "hollow"
     },
