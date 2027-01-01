@@ -1,0 +1,103 @@
+{
+ "switches": [
+  {
+   "label": "Measure",
+   "options": [
+    "Ground heat loss",
+    "Heating"
+   ]
+  }
+ ],
+ "legend": [
+  [
+   "hollow",
+   "Kiva"
+  ],
+  [
+   "solid",
+   "Run FV"
+  ]
+ ],
+ "sets": {
+  "Ground heat loss": {
+   "axis": "Yearly mean ground heat loss, W, in Taos, New Mexico",
+   "unit": "W",
+   "max": 2100,
+   "note": "Run FV gives 2.8 to 3.9 times the heat loss of Kiva.",
+   "compare": {
+    "to": "series",
+    "name": "Kiva"
+   },
+   "rows": [
+    {
+     "label": "Walk-out",
+     "values": [
+      182,
+      712
+     ]
+    },
+    {
+     "label": "Courtyard",
+     "values": [
+      649,
+      2025
+     ]
+    },
+    {
+     "label": "Angled wing",
+     "values": [
+      304,
+      926
+     ]
+    },
+    {
+     "label": "Hillside",
+     "values": [
+      339,
+      938
+     ]
+    }
+   ]
+  },
+  "Heating": {
+   "axis": "Heating a year, kWh, in Taos, New Mexico",
+   "unit": "kWh",
+   "max": 45000,
+   "note": "Run FV gives 45% more heating in the walk-out house and 7 to 10% more in the other three.",
+   "compare": {
+    "to": "series",
+    "name": "Kiva"
+   },
+   "rows": [
+    {
+     "label": "Walk-out",
+     "values": [
+      4165,
+      6028
+     ]
+    },
+    {
+     "label": "Courtyard",
+     "values": [
+      39793,
+      43753
+     ]
+    },
+    {
+     "label": "Angled wing",
+     "values": [
+      10565,
+      11266
+     ]
+    },
+    {
+     "label": "Hillside",
+     "values": [
+      8599,
+      9310
+     ]
+    }
+   ]
+  }
+ }
+}
