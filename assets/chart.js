@@ -21,8 +21,8 @@
 // Lines (type "lines"): x {max, step, label}, y {min, max, ticks}, unit,
 // marks [{y, label}] for level lines, event {x, label} for a moment, and
 // each set is {note, series: [{name, style, values}]}, one value per step
-// of x (null where there is none), style "dotted", "thin", "dashed" or
-// "solid", or "faint", "light", "mid" and "solid" as a scale of ink. The
+// of x (null where there is none), style "dotted", "thin", "dashed",
+// "dashdot" or "solid", or "faint", "light", "mid" and "solid" as a scale of ink. The
 // lines draw on from the left when the chart first comes into view and on
 // every switch; with stagger (ms) each series starts that long after the
 // one before, in order.

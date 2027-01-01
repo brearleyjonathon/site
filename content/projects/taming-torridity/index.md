@@ -61,13 +61,15 @@ Cooling is higher than in the thesis with every method. Jerboa 1.1 underestimate
 
 Read Kiva as an upper estimate. It calculates warmer ground than Run FV, and EnergyPlus gives its house a smaller, less efficient air conditioner.
 
-The power outage was run again too. Heating, cooling, mechanical ventilation, lights, and plugs are off. One case has no ventilation. In the other, every window opens halfway when outdoor air is less than 1 °C warmer than the room.
+The power outage was run again too. The power goes out on the second afternoon. Heating, cooling, mechanical ventilation, lights, and plugs are off. One case has no ventilation. In the other, every window opens halfway when the outdoor air is less than 1 °C warmer than the room.
+
+Standard effective temperature (SET) combines air temperature, radiant temperature, and humidity into one feels-like value. LEED's power outage credit uses 30 °C as its upper limit for livable conditions.
 
 ![The power outage, run again](outage-rerun.json)
 
-This chart shows air temperature. Without ventilation the indoor humidity nears 100%, where the heat index formula is not valid. The FC factor is left out because it follows Run FV, up to about 2 °C warmer.
+Without ventilation, the bare-slab house in Phoenix peaks at a SET of 39.5 °C with Ground Domain and 49 °C with the FC factor. The FC factor and Run FV use one ground temperature per month, so their soil does not respond as the house warms up. Ground Domain and Kiva calculate the soil hour by hour, which suits an outage better.
 
-The FC factor and Run FV use one ground temperature per month, so their soil does not respond as the house warms up. Ground Domain and Kiva calculate the soil hour by hour, which suits an outage better.
+Indoor humidity reaches about 100% without ventilation. SET has been tested with people up to about 80%, so the highest values are estimates.
 
 These runs do not reproduce the outage results in the thesis, and the cause is unknown. With insulation under the slab, the default ground, and natural ventilation, the house in Phoenix passes a heat index of 32 °C for 107 hours, where the thesis has 92. In Austin it is 39 hours, where the thesis has 51.
 

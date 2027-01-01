@@ -617,6 +617,11 @@ ul.rows li, ol.rows li { margin-bottom: .7em; }
 .key.line.thin { border-top-width: 1px; opacity: .6; }
 .key.line.dashed { border-top-style: dashed; }
 .key.line.solid { border-top-width: 3px; }
+.key.line.dashdot {
+  height: 1.5px;
+  border-top: 0;
+  background: repeating-linear-gradient(to right, var(--text) 0 7px, transparent 7px 10px, var(--text) 10px 11.5px, transparent 11.5px 14.5px);
+}
 .key.line.faint { border-top-width: 1px; opacity: .35; }
 .key.line.light { border-top-width: 1.5px; opacity: .55; }
 .key.line.mid { border-top-width: 2px; opacity: .8; }
@@ -645,6 +650,7 @@ ul.rows li, ol.rows li { margin-bottom: .7em; }
 .chart-plot .series.dotted { stroke-width: 1.5; stroke-dasharray: 0 3.5; stroke-opacity: .6; }
 .chart-plot .series.thin { stroke-width: 1; stroke-opacity: .6; }
 .chart-plot .series.dashed { stroke-width: 1.5; stroke-dasharray: 5 3.5; stroke-linecap: butt; }
+.chart-plot .series.dashdot { stroke-width: 1.5; stroke-dasharray: 9 3 1.5 3; stroke-linecap: butt; }
 .chart-plot .series.solid { stroke-width: 2.75; }
 /* A scale of ink, for lines that are one thing turned up: faint to solid. */
 .chart-plot .series.faint { stroke-width: 1.25; stroke-opacity: .35; }
