@@ -41,7 +41,7 @@ The simplest approaches give the ground a fixed temperature: the EnergyPlus defa
 
 For a house on an uninsulated slab, which the energy code allows in hot climates, the choice of modeling approach changes the results by nearly four times, which is what we see above. With insulation under the slab, the methods roughly agree.
 
-![Five ways to model the same ground](ground.json)
+![Six ways to model the same ground](ground.json)
 
 The power outage shows it more starkly. Here the same house loses power on the second afternoon, and the ground is modeled three of those ways.
 
