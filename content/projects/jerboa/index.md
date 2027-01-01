@@ -4,7 +4,7 @@ date: 2022, version 2.0 in 2026
 description: A Grasshopper toolset for modelling the ground under a building in EnergyPlus.
 ---
 
-Jerboa connects the floors and walls of a Honeybee model to the soil around them, then simulates the building in EnergyPlus.
+Jerboa connects the floors and walls of a building to the soil around them, then simulates it in EnergyPlus. It works with a Honeybee model or an existing EnergyPlus file (IDF).
 
 [**Open Jerboa**](https://jerboa.fyi/)
 
