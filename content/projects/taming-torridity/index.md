@@ -43,31 +43,29 @@ For a house on an uninsulated slab, which the energy code allows in hot climates
 
 ![Six ways to model the same ground](ground.json)
 
-The power outage shows it more starkly. Here the same house loses power on the second afternoon, and the ground is modeled three of those ways.
+The power outage shows it more starkly. Here the same house loses power on the second afternoon. These runs are from January 2027, with Jerboa 2.0.1 and EnergyPlus 25.2. They add Run FV, the ground solver that is new in version 2.0.
 
-![The same power cut, three ways](methods.json)
+Heating, cooling, mechanical ventilation, lights, and plugs are off. One case has no ventilation. In the other, every window opens halfway when the outdoor air is less than 1 °C warmer than the room.
+
+![The same power outage, six ways](outage-rerun.json)
+
+Without ventilation, the bare-slab house in Phoenix peaks at 33 °C with Ground Domain and 42.7 °C with the FC factor. The FC factor and Run FV use one ground temperature per month, so their soil does not respond as the house warms up. Ground Domain and Kiva calculate the soil hour by hour, which suits an outage better.
+
+These runs do not reproduce the outage results in the thesis, and the cause is unknown. The thesis counted the hours above a heat index of 32 °C. With insulation under the slab, the default ground, and natural ventilation, the house in Phoenix passes it for 107 hours, where the thesis has 92. In Austin it is 39 hours, where the thesis has 51.
 
 It is easy to miss. Every method runs without complaint, and in a large building the ground is a small part of the whole. Also, most building energy simulations are intended to capture annual energy and peak loads where these rules of thumb become less consequential in a larger picture. However, in a focused week long simulation in a small house, the ground relationship becomes very significant. 
 
 The thesis compares the several available methods for modeling ground-coupled slabs and basements, and proposes a simplified analytical approach based on results from detailed Kiva and Ground Domain models. These methods, and the analytical one, are released in a Grasshopper plugin called [Jerboa](https://www.food4rhino.com/en/app/jerboa). Design work that follows uses Ground Domain.
 
-### The comparison, run again
+### The cooling comparison, run again
 
-In January 2027 the comparison was run again with Jerboa 2.0.1 and EnergyPlus 25.2. It adds Run FV, the ground solver that is new in version 2.0. The slab preprocessor has no component in this version, so its bars use the ground temperatures from the thesis.
+In January 2027 the yearly cooling was run again too, with the same versions. The slab preprocessor has no component in this version, so its bars use the ground temperatures from the thesis.
 
 ![Seven ways to model the same ground, run again](ground-rerun.json)
 
 Cooling is higher than in the thesis with every method. Jerboa 1.1 underestimated the FC factor's slab edge loss, and EnergyPlus 9.6 did not balance the heat between a Kiva floor and the room. The house was also rebuilt, which accounts for part of the increase.
 
 Read Kiva as an upper estimate. It calculates warmer ground than Run FV, and EnergyPlus gives its house a smaller, less efficient air conditioner.
-
-The power outage was run again too. The power goes out on the second afternoon. Heating, cooling, mechanical ventilation, lights, and plugs are off. One case has no ventilation. In the other, every window opens halfway when the outdoor air is less than 1 °C warmer than the room.
-
-![The power outage, run again](outage-rerun.json)
-
-Without ventilation, the bare-slab house in Phoenix peaks at 33 °C with Ground Domain and 42.7 °C with the FC factor. The FC factor and Run FV use one ground temperature per month, so their soil does not respond as the house warms up. Ground Domain and Kiva calculate the soil hour by hour, which suits an outage better.
-
-This chart shows air temperature, where the outage chart from the thesis shows heat index. The new runs do not reproduce the thesis, and the cause is unknown. Counted in heat index, the house in Phoenix with insulation under the slab, the default ground, and natural ventilation passes 32 °C for 107 hours, where the thesis has 92. In Austin it is 39 hours, where the thesis has 51.
 
 ## Three moves
 

@@ -138,7 +138,7 @@
   "Austin / No insulation": {
    "unit": "kWh/m²",
    "max": 30,
-   "note": "Austin's bare slab spreads the methods even wider. The preprocessor gives over a third less cooling than Kiva.",
+   "note": "On Austin's bare slab the methods also disagree by nearly four times. The preprocessor gives over a third less cooling than Kiva.",
    "compare": {
     "to": "row",
     "row": 5,
@@ -176,14 +176,14 @@
     {
      "label": "Ground Domain",
      "values": [
-      24.3
+      24.2
      ],
      "style": "solid"
     },
     {
      "label": "Kiva",
      "values": [
-      26.6
+      25.4
      ],
      "style": "solid"
     }
